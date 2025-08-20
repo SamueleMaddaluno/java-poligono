@@ -1,0 +1,9 @@
+package Interfaccia;
+
+public interface  Poligono {
+
+
+    public double calcolaPerimetro();
+    public double calcolaArea();
+
+}
